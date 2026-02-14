@@ -1,0 +1,19 @@
+{
+  "name": "claude-workspace",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ambiente completo para desenvolvimento com IA: projetos, agentes, skills, MCP servers e workflows",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/",
+    "test:llm": "node tools/test-llm.js",
+    "scaffold": "node tools/scaffold.js",
+    "validate:mcp": "node tools/validate-mcp.js",
+    "postinstall": "echo '✅ Claude Workspace pronto! Execute: cp .env.example .env'"
+  },
+  "keywords": ["claude", "mcp", "ai", "agents", "llm", "anthropic", "openai", "gemini", "ollama"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

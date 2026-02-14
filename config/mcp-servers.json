@@ -1,0 +1,12 @@
+{
+  "servers": {},
+  "_comment": "Registre seus MCP servers aqui. Exemplo:",
+  "_example": {
+    "meu-server": {
+      "command": "node",
+      "args": ["mcp-servers/meu-server/src/index.js"],
+      "env": {},
+      "enabled": true
+    }
+  }
+}

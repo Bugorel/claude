@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Write(projects/**)",
+      "Write(agents/**)",
+      "Write(skills/**)",
+      "Write(mcp-servers/**)",
+      "Write(workflows/**)",
+      "Write(tools/**)",
+      "Write(tests/**)",
+      "Bash(npm *)",
+      "Bash(node *)",
+      "Bash(npx *)"
+    ]
+  },
+  "mcpServers": {}
+}

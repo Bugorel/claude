@@ -1,0 +1,25 @@
+{
+  "workspace": {
+    "name": "Claude Workspace",
+    "version": "1.0.0",
+    "language": "pt-BR"
+  },
+  "defaults": {
+    "llmProvider": "claude",
+    "logLevel": "info",
+    "timeout": 30000,
+    "maxRetries": 3
+  },
+  "scaffold": {
+    "author": "",
+    "license": "MIT",
+    "defaultPackageManager": "npm"
+  },
+  "paths": {
+    "projects": "./projects",
+    "agents": "./agents",
+    "skills": "./skills",
+    "mcpServers": "./mcp-servers",
+    "workflows": "./workflows"
+  }
+}

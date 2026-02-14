@@ -1,0 +1,128 @@
+# 🧠 Claude Workspace
+
+**Ambiente completo para desenvolvimento com IA: projetos, agentes, skills, MCP servers e workflows.**
+
+Compatível com **Claude (Anthropic)**, **GPT (OpenAI)**, **Gemini (Google)** e **Ollama (local)**.
+
+---
+
+## 📁 Estrutura
+
+```
+Claude/
+├── config/          → Configurações globais (LLMs, MCP, settings)
+├── core/            → Bibliotecas compartilhadas e abstração de LLMs
+│   ├── llm/         → Providers unificados (Claude, GPT, Gemini, Ollama)
+│   ├── mcp/         → Utilitários MCP (templates, client helpers)
+│   └── utils/       → Funções auxiliares compartilhadas
+├── projects/        → Seus projetos (cada um isolado com seu próprio setup)
+├── agents/          → Agentes autônomos de IA
+├── skills/          → Skills reutilizáveis para Claude/agentes
+├── mcp-servers/     → Servidores MCP customizados
+├── workflows/       → Pipelines de automação multi-step
+├── tools/           → Scripts CLI (scaffold, test, validate)
+├── docs/            → Documentação expandida e guias
+├── tests/           → Testes globais
+└── .claude/         → Configurações específicas do Claude Code
+```
+
+## 🚀 Quick Start
+
+```bash
+# 1. Clone
+git clone https://github.com/SEU_USER/claude-workspace.git "D:\Documentos\Claude"
+cd "D:\Documentos\Claude"
+
+# 2. Instale dependências
+# Windows:
+.\install.ps1
+# Linux/Mac:
+chmod +x install.sh && ./install.sh
+
+# 3. Configure suas API keys
+cp .env.example .env
+# Edite .env com suas chaves
+
+# 4. Teste a conexão com os LLMs
+node tools/test-llm.js
+
+# 5. Crie seu primeiro projeto
+node tools/scaffold.js project meu-projeto
+```
+
+> 📖 Guia detalhado: [QUICK_START.md](./QUICK_START.md)
+> 📐 Arquitetura: [ARCHITECTURE.md](./ARCHITECTURE.md)
+
+## 🔌 Providers de LLM
+
+| Provider  | Status | Modelo Padrão          | Tipo   |
+|-----------|--------|------------------------|--------|
+| Claude    | ✅     | claude-sonnet-4-20250514 | API    |
+| GPT       | ✅     | gpt-4o                 | API    |
+| Gemini    | ✅     | gemini-2.0-flash       | API    |
+| Ollama    | ✅     | llama3.1               | Local  |
+
+## 🛠️ Comandos Úteis
+
+```bash
+# Scaffold (criar novos componentes a partir de templates)
+node tools/scaffold.js project <nome>       # Novo projeto
+node tools/scaffold.js agent <nome>         # Novo agente
+node tools/scaffold.js skill <nome>         # Nova skill
+node tools/scaffold.js mcp-server <nome>    # Novo MCP server
+node tools/scaffold.js workflow <nome>      # Novo workflow
+
+# Testar conexões LLM
+node tools/test-llm.js                      # Testa todos
+node tools/test-llm.js --provider claude    # Testa um específico
+
+# Validar MCP server
+node tools/validate-mcp.js mcp-servers/meu-server
+
+# Rodar testes
+npm test
+```
+
+## 📦 Templates
+
+Cada diretório principal tem um `_template/` com a estrutura base:
+
+- **projects/_template/** → Projeto Node.js com suporte a múltiplos LLMs
+- **agents/_template/** → Agente com loop de decisão e ferramentas
+- **skills/_template/** → Skill com SKILL.md e handler
+- **mcp-servers/_template/** → MCP server completo com stdio transport
+- **workflows/_template/** → Pipeline com steps encadeados
+
+## 🔧 Claude Code Integration
+
+O diretório `.claude/` contém configurações para o Claude Code:
+
+```bash
+.claude/
+├── commands/        → Slash commands customizados (/scaffold, /test, etc.)
+└── settings.json    → Configurações do Claude Code para este workspace
+```
+
+## 📚 Documentação
+
+### Guias
+- [Configuração do Workspace](./docs/guides/configuracao.md) — Setup inicial, .env, configs
+- [Usando LLM Providers](./docs/guides/usando-llm-providers.md) — API unificada, modelos, comparação
+- [Criando um Projeto](./docs/guides/criando-projeto.md) — Aplicações independentes
+- [Criando um Agente](./docs/guides/criando-agente.md) — Loop observe-think-act
+- [Criando uma Skill](./docs/guides/criando-skill.md) — Blocos reutilizáveis de prompt + código
+- [Criando um MCP Server](./docs/guides/criando-mcp-server.md) — Servidores para Claude Code/Desktop
+- [Criando um Workflow](./docs/guides/criando-workflow.md) — Pipelines de automação
+
+### API Reference
+- [LLM Providers](./docs/api-reference/llm-providers.md) — createProvider, chat, stream, embed
+- [Utilitários e CLI](./docs/api-reference/utils-e-cli.md) — loadEnv, createLogger, scaffold
+
+### Exemplos Práticos
+- [Agente Pesquisador](./docs/examples/agente-pesquisador.md) — Agente que pesquisa e gera resumos
+- [MCP Server de Notas](./docs/examples/mcp-server-notas.md) — CRUD de notas via MCP
+- [Workflow Resumo Comparativo](./docs/examples/workflow-resumo-comparativo.md) — Pipeline multi-LLM
+
+## 📄 Licença
+
+MIT - Use, modifique e distribua livremente.

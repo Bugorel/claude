@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "whatsapp": {
+      "command": "node",
+      "args": ["E:\\Claude\\mcp-servers\\whatsapp\\src\\main.ts"],
+      "timeout": 15
+    },
+    "google-flights": {
+      "command": "python",
+      "args": ["E:\\Claude\\mcp-servers\\google-flights\\flights-mcp-server.py"],
+      "env": {
+        "PYTHONPATH": "E:\\Claude\\mcp-servers\\google-flights"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    }
+  }
+}

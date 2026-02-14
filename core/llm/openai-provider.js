@@ -18,7 +18,7 @@ export class OpenAIProvider extends BaseLLMProvider {
     const body = {
       model,
       messages,
-      max_tokens: maxTokens,
+      max_completion_tokens: maxTokens,
       ...(options.temperature !== undefined && { temperature: options.temperature }),
       ...(options.tools && { tools: options.tools.map(t => ({ type: 'function', function: t })) }),
     };

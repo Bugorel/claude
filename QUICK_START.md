@@ -3,8 +3,8 @@
 ## 1. Instalação (2 min)
 
 ```bash
-git clone https://github.com/SEU_USER/claude-workspace.git "D:\Documentos\Claude"
-cd "D:\Documentos\Claude"
+git clone https://github.com/SEU_USER/claude-workspace.git "E:\Claude"
+cd "E:\Claude"
 .\install.ps1          # Windows
 cp .env.example .env   # Configure suas API keys
 ```

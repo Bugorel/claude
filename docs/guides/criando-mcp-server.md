@@ -70,7 +70,7 @@ No arquivo de configuração do Claude Desktop ou em `.claude/settings.json`:
   "mcpServers": {
     "meu-server": {
       "command": "node",
-      "args": ["D:/Documentos/Claude/mcp-servers/meu-server/src/index.js"]
+      "args": ["E:/Claude/mcp-servers/meu-server/src/index.js"]
     }
   }
 }

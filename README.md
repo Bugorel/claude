@@ -26,12 +26,54 @@ Claude/
 └── .claude/         → Configurações específicas do Claude Code
 ```
 
+## 🎯 Como Usar — Claude Code (Recomendado)
+
+A forma principal de interagir com este workspace é via **Claude Code** no terminal.
+Abra o workspace e converse:
+
+```bash
+cd "E:\Claude"
+claude
+```
+
+### Slash Commands
+
+| Comando | O que faz |
+|---------|-----------|
+| `/help` | Lista todos os comandos disponíveis |
+| `/scaffold` | Wizard interativo para criar qualquer componente |
+| `/novo-projeto` | Criar projeto com código inicial |
+| `/novo-agente` | Criar agente de IA com tools customizadas |
+| `/nova-skill` | Criar skill reutilizável |
+| `/novo-mcp` | Criar MCP server completo |
+| `/novo-workflow` | Criar pipeline de automação |
+| `/status` | Dashboard do workspace (componentes, providers, configs) |
+| `/listar` | Listar todos os componentes criados |
+| `/config` | Ver e editar configurações |
+| `/deploy-mcp` | Registrar MCP server no Claude Desktop |
+| `/test-connections` | Testar conexão com LLM providers |
+| `/docs` | Ver documentação disponível |
+
+### Linguagem Natural
+
+Você também pode pedir qualquer coisa em linguagem natural:
+
+```
+> cria um agente que lê arquivos CSV e gera relatórios
+> faz um MCP server que acessa a API do GitHub
+> cria um workflow que resume artigos de um RSS
+> adiciona uma tool de busca no agente pesquisador
+> mostra o status do workspace
+```
+
+O Claude Code entende o contexto do workspace e cria os arquivos corretamente.
+
 ## 🚀 Quick Start
 
 ```bash
 # 1. Clone
-git clone https://github.com/SEU_USER/claude-workspace.git "D:\Documentos\Claude"
-cd "D:\Documentos\Claude"
+git clone https://github.com/SEU_USER/claude-workspace.git "E:\Claude"
+cd "E:\Claude"
 
 # 2. Instale dependências
 # Windows:
@@ -106,6 +148,7 @@ O diretório `.claude/` contém configurações para o Claude Code:
 ## 📚 Documentação
 
 ### Guias
+- [Usando com Claude Code](./docs/guides/usando-claude-code.md) — **Comece aqui!** Interface principal
 - [Configuração do Workspace](./docs/guides/configuracao.md) — Setup inicial, .env, configs
 - [Usando LLM Providers](./docs/guides/usando-llm-providers.md) — API unificada, modelos, comparação
 - [Criando um Projeto](./docs/guides/criando-projeto.md) — Aplicações independentes

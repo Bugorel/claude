@@ -44,3 +44,6 @@ projects/*/node_modules/
 projects/*/.env
 mcp-servers/*/node_modules/
 agents/*/node_modules/
+
+# Generated outputs
+outputs/

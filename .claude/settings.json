@@ -9,10 +9,32 @@
       "Write(workflows/**)",
       "Write(tools/**)",
       "Write(tests/**)",
+      "Write(docs/**)",
+      "Write(config/**)",
+      "Write(core/**)",
+      "Write(CLAUDE.md)",
+      "Write(README.md)",
+      "Write(ARCHITECTURE.md)",
+      "Write(QUICK_START.md)",
+      "Write(.env)",
+      "Write(.env.example)",
+      "Write(.gitignore)",
+      "Write(package.json)",
       "Bash(npm *)",
       "Bash(node *)",
-      "Bash(npx *)"
+      "Bash(npx *)",
+      "Bash(git *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(cat *)",
+      "Bash(ls *)",
+      "Bash(dir *)",
+      "Bash(echo *)",
+      "Bash(type *)",
+      "Bash(Get-ChildItem *)",
+      "Bash(Get-Content *)",
+      "Bash(Test-Path *)"
     ]
-  },
-  "mcpServers": {}
+  }
 }

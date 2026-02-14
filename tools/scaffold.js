@@ -10,7 +10,7 @@
  *   node tools/scaffold.js workflow meu-workflow
  */
 
-import { cpSync, mkdirSync, readFileSync, writeFileSync, existsSync } from 'fs';
+import { cpSync, mkdirSync, readFileSync, writeFileSync, existsSync, readdirSync } from 'fs';
 import { resolve, dirname, join } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -62,8 +62,6 @@ cpSync(templatePath, destPath, { recursive: true });
 
 // Substitui placeholders nos arquivos
 function replaceInFiles(dir) {
-  const { readdirSync, statSync } = await import('fs');
-  // Simplified: replace {{NAME}} placeholders
   const entries = readdirSync(dir, { withFileTypes: true });
   for (const entry of entries) {
     const fullPath = join(dir, entry.name);
@@ -81,6 +79,8 @@ function replaceInFiles(dir) {
     }
   }
 }
+
+replaceInFiles(destPath);
 
 console.log(`✅ ${type} "${name}" criado em ${dest}/${name}/`);
 console.log(`   cd ${dest}/${name} && npm install`);

@@ -127,9 +127,9 @@ Em `claude_desktop_config.json`:
   "mcpServers": {
     "notas": {
       "command": "node",
-      "args": ["D:/Documentos/Claude/mcp-servers/notas/src/index.js"],
+      "args": ["E:/Claude/mcp-servers/notas/src/index.js"],
       "env": {
-        "NOTAS_DIR": "D:/Documentos/Claude/mcp-servers/notas/data"
+        "NOTAS_DIR": "E:/Claude/mcp-servers/notas/data"
       }
     }
   }

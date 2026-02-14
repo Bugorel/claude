@@ -1,12 +1,54 @@
 {
-  "servers": {},
-  "_comment": "Registre seus MCP servers aqui. Exemplo:",
-  "_example": {
-    "meu-server": {
+  "servers": {
+    "whatsapp": {
       "command": "node",
-      "args": ["mcp-servers/meu-server/src/index.js"],
-      "env": {},
-      "enabled": true
+      "args": ["E:\\Claude\\mcp-servers\\whatsapp\\src\\main.ts"],
+      "description": "WhatsApp integration - send/receive messages, search contacts, list chats",
+      "enabled": true,
+      "type": "productivity",
+      "requirements": ["Node.js >= 23.10.0", "WhatsApp account"],
+      "setup": "Run 'node src/main.ts' first time to authenticate via QR code",
+      "docs": "mcp-servers/whatsapp/WORKSPACE_SETUP.md"
+    },
+    "google-flights": {
+      "command": "python",
+      "args": ["E:\\Claude\\mcp-servers\\google-flights\\flights-mcp-server.py"],
+      "env": {
+        "PYTHONPATH": "E:\\Claude\\mcp-servers\\google-flights"
+      },
+      "description": "Flight search and travel planning using Google Flights API",
+      "enabled": true,
+      "type": "productivity",
+      "requirements": ["Python >= 3.10", "pip packages: mcp, fast-flights"],
+      "setup": "Run 'pip install -r requirements.txt' in google-flights directory",
+      "docs": "mcp-servers/google-flights/WORKSPACE_SETUP.md"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "description": "Browser automation with Playwright - web scraping, testing, screenshots",
+      "enabled": true,
+      "type": "automation",
+      "requirements": ["Node.js >= 18", "npx or global: npm install -g @playwright/mcp"],
+      "setup": "Already installed globally. Optional: add --browser, --headless flags",
+      "docs": "mcp-servers/playwright/WORKSPACE_SETUP.md",
+      "options": {
+        "browser": "chromium (or firefox, webkit, msedge)",
+        "headless": "true (or --headed for visible browser)",
+        "viewport-size": "1280x720 (or any WIDTHxHEIGHT)"
+      }
     }
+  },
+  "_comment": "MCP Servers Registry - Configured servers for Claude Desktop integration",
+  "_docs": {
+    "whatsapp": "Personal WhatsApp integration via Baileys API",
+    "google-flights": "Flight search and travel planning",
+    "playwright": "Official Microsoft browser automation"
+  },
+  "_claude_desktop_config": {
+    "_location_windows": "%APPDATA%\\Claude\\claude_desktop_config.json",
+    "_location_macos": "~/Library/Application Support/Claude/claude_desktop_config.json",
+    "_location_linux": "~/.config/Claude/claude_desktop_config.json",
+    "_format": "Copy entries from 'servers' object to 'mcpServers' in Claude Desktop config"
   }
 }
